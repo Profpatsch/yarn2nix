@@ -37,5 +37,5 @@ tests:
       - tasty-th >= 0.1.7
       - tasty-hunit >= 0.9
       - tasty-quickcheck >= 0.8
-      - quickcheck-instances == 0.3.*
+      - quickcheck-instances >= 0.3 && < 0.5
       - neat-interpolation >= 0.3
